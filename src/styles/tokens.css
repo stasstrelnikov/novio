@@ -1,0 +1,110 @@
+/*
+  Neutrals lean pine so the one saturated color, marigold, only ever means
+  "this is waiting for you". Blue is for review and focus, red for failure.
+*/
+:root {
+  --font-ui: 'Mona Sans Variable', system-ui, sans-serif;
+  --font-code: 'Commit Mono', ui-monospace, monospace;
+
+  --text-xs: 11px;
+  --text-sm: 12px;
+  --text-md: 13px;
+  --text-lg: 14px;
+  --text-xl: 20px;
+
+  --radius-sm: 4px;
+  --radius: 6px;
+  --radius-lg: 10px;
+
+  --bar: 44px;
+  --head: 38px;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+:root[data-theme='light'] {
+  color-scheme: light;
+  --rail: oklch(0.945 0.008 165);
+  --base: oklch(0.982 0.004 165);
+  --sheet: oklch(1 0 0);
+  --raised: oklch(0.955 0.007 165);
+  --hover: oklch(0.915 0.01 165);
+  --press: oklch(0.885 0.012 165);
+  --line: oklch(0.885 0.009 165);
+  --line-strong: oklch(0.79 0.013 165);
+
+  --ink: oklch(0.24 0.018 170);
+  --ink-2: oklch(0.43 0.016 170);
+  --ink-3: oklch(0.51 0.015 170);
+
+  --solid: oklch(0.29 0.025 170);
+  --solid-hover: oklch(0.36 0.028 170);
+  --on-solid: oklch(0.985 0.004 165);
+
+  --signal: oklch(0.82 0.158 80);
+  --signal-hover: oklch(0.78 0.158 78);
+  --signal-soft: oklch(0.955 0.045 88);
+  --signal-line: oklch(0.72 0.14 76);
+  --on-signal: oklch(0.25 0.05 75);
+
+  --blue: oklch(0.49 0.13 250);
+  --red: oklch(0.52 0.18 27);
+  --red-soft: oklch(0.965 0.018 27);
+  --red-line: oklch(0.82 0.08 27);
+  --green: oklch(0.47 0.11 152);
+
+  --add: oklch(0.967 0.028 155);
+  --add-edge: oklch(0.925 0.052 155);
+  --del: oklch(0.966 0.018 27);
+  --del-edge: oklch(0.93 0.036 27);
+
+  --t-key: oklch(0.45 0.13 255);
+  --t-str: oklch(0.44 0.09 60);
+  --t-num: oklch(0.46 0.13 330);
+  --t-com: oklch(0.5 0.015 170);
+
+  --shadow: 0 1px 2px oklch(0.24 0.02 170 / 0.08), 0 8px 24px oklch(0.24 0.02 170 / 0.14);
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --rail: oklch(0.205 0.013 170);
+  --base: oklch(0.24 0.014 170);
+  --sheet: oklch(0.222 0.013 170);
+  --raised: oklch(0.285 0.016 170);
+  --hover: oklch(0.315 0.018 170);
+  --press: oklch(0.35 0.02 170);
+  --line: oklch(0.318 0.016 170);
+  --line-strong: oklch(0.43 0.018 170);
+
+  --ink: oklch(0.94 0.008 165);
+  --ink-2: oklch(0.78 0.012 165);
+  --ink-3: oklch(0.69 0.014 165);
+
+  --solid: oklch(0.92 0.012 165);
+  --solid-hover: oklch(0.99 0.006 165);
+  --on-solid: oklch(0.23 0.02 170);
+
+  --signal: oklch(0.82 0.155 80);
+  --signal-hover: oklch(0.87 0.145 84);
+  --signal-soft: oklch(0.305 0.04 82);
+  --signal-line: oklch(0.6 0.115 78);
+  --on-signal: oklch(0.24 0.05 75);
+
+  --blue: oklch(0.76 0.105 245);
+  --red: oklch(0.75 0.135 25);
+  --red-soft: oklch(0.272 0.028 25);
+  --red-line: oklch(0.46 0.09 25);
+  --green: oklch(0.79 0.13 152);
+
+  --add: oklch(0.285 0.04 158);
+  --add-edge: oklch(0.34 0.055 158);
+  --del: oklch(0.285 0.042 22);
+  --del-edge: oklch(0.355 0.07 22);
+
+  --t-key: oklch(0.8 0.09 245);
+  --t-str: oklch(0.83 0.085 75);
+  --t-num: oklch(0.8 0.09 335);
+  --t-com: oklch(0.69 0.014 165);
+
+  --shadow: 0 1px 2px oklch(0.1 0.01 170 / 0.4), 0 12px 32px oklch(0.1 0.01 170 / 0.5);
+}
